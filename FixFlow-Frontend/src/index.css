@@ -1,0 +1,90 @@
+
+/* Global Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #263445;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* Form Elements */
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+.form-control,
+.form-select {
+    border-radius: 7px;
+    padding: 10px;
+}
+
+/* Links */
+
+a {
+    text-decoration: none;
+}
+
+/* Main Container */
+
+.container {
+    max-width: 1200px;
+}
+
+/* Cards */
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+/* Tables */
+
+.table {
+    vertical-align: middle;
+    margin-bottom: 0;
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 7px;
+    font-weight: 500;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 600;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}

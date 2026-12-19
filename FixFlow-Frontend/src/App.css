@@ -1,0 +1,349 @@
+
+#root {
+    min-height: 100vh;
+}
+
+/* Navbar */
+
+.navbar {
+    background: linear-gradient(90deg, #123b70, #1769aa) !important;
+    padding: 15px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.navbar .btn {
+    padding: 8px 16px;
+}
+
+/* Cards */
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card:not(.login-card):not(.register-card):hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09) !important;
+}
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Tables */
+
+.table thead th {
+    background-color: #123b70;
+    color: white;
+    padding: 13px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    padding: 12px;
+}
+
+.table tbody tr:hover {
+    background-color: #edf4fc;
+}
+
+/* Forms */
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #2878c7;
+    box-shadow: 0 0 0 0.2rem rgba(40, 120, 199, 0.15);
+}
+
+.form-control,
+.form-select {
+    border-radius: 7px;
+}
+
+/* Buttons */
+
+.btn-primary {
+    background-color: #1769aa;
+    border-color: #1769aa;
+}
+
+.btn-primary:hover {
+    background-color: #123b70;
+    border-color: #123b70;
+}
+
+/* Dashboard headings */
+
+.container > h2 {
+    color: #123b70;
+    margin-bottom: 22px;
+    font-weight: 700;
+}
+
+.container > h4 {
+    color: #1769aa;
+    margin-bottom: 18px;
+}
+
+/* Dashboard statistics */
+
+.card h5 {
+    color: #526477;
+    font-size: 16px;
+}
+
+.card h2 {
+    color: #1769aa;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.card h4 {
+    color: #123b70;
+}
+
+/* Login Page */
+
+.login-card {
+    border-radius: 15px;
+    padding: 35px !important;
+    border: none;
+}
+
+.login-title {
+    color: #123b70;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.login-card .form-label {
+    color: #263445;
+    font-weight: 600;
+}
+
+.login-card .btn {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Registration Page */
+
+.register-card {
+    border-radius: 15px;
+    padding: 35px !important;
+    border: none;
+}
+
+.register-title {
+    color: #123b70;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.register-card .form-label {
+    color: #263445;
+    font-weight: 600;
+}
+
+.register-card .btn {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Admin Dashboard */
+
+.admin-stat-card {
+    border-radius: 12px;
+    border-left: 5px solid #1769aa;
+    min-height: 125px;
+}
+
+.admin-stat-card h2 {
+    margin-top: 10px;
+}
+
+.admin-icon {
+    font-size: 35px;
+    background-color: #edf4fc;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.admin-section-title {
+    color: #123b70;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.admin-activities {
+    padding-left: 22px;
+    margin-top: 10px;
+}
+
+.admin-activities li {
+    padding: 8px 0;
+    color: #526477;
+}
+
+/* User Dashboard */
+
+.user-stat-card {
+    border-radius: 12px;
+    border-left: 5px solid #1769aa;
+    min-height: 125px;
+}
+
+.user-stat-card h2 {
+    margin-top: 10px;
+}
+
+.user-icon {
+    font-size: 35px;
+    background-color: #edf4fc;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.user-section-title {
+    color: #123b70;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Technician Dashboard */
+
+.technician-welcome-card {
+    border-radius: 12px;
+    border-left: 5px solid #1769aa;
+    background-color: #ffffff;
+}
+
+.technician-welcome-card h4 {
+    color: #123b70;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.technician-welcome-card p {
+    color: #526477;
+}
+
+.technician-stat-card {
+    border-radius: 12px;
+    border-left: 5px solid #1769aa;
+    min-height: 125px;
+}
+
+.technician-stat-card h2 {
+    margin-top: 10px;
+}
+
+.technician-icon {
+    font-size: 35px;
+    background-color: #edf4fc;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.technician-section-title {
+    color: #123b70;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Submit Complaint Page */
+
+.submit-complaint-card {
+    border-radius: 15px;
+    border: none;
+    padding: 35px !important;
+}
+
+.submit-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.submit-title {
+    color: #123b70;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.submit-complaint-card .form-label {
+    color: #263445;
+    font-weight: 600;
+}
+
+.submit-complaint-card .form-control,
+.submit-complaint-card .form-select {
+    padding: 11px;
+}
+
+.submit-btn {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* User Profile Page */
+
+.profile-card {
+    border-radius: 15px;
+    border: none;
+    padding: 35px !important;
+}
+
+.profile-icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.profile-title {
+    color: #123b70;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.profile-card .form-label {
+    color: #263445;
+    font-weight: 600;
+}
+
+.profile-card .form-control {
+    padding: 11px;
+}
+
+.profile-btn {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 21px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+
+    .login-card,
+    .register-card,
+    .profile-card,
+    .submit-complaint-card {
+        padding: 22px !important;
+    }
+}
